@@ -1,0 +1,8 @@
+flask
+flask_sqlalchemy
+flask_migrate
+flask_redis
+psycopg2-binary
+gunicorn
+python-dotenv
+pytest
